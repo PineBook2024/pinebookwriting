@@ -16,7 +16,7 @@ export default function BrandAbout(props) {
 
     return (
         <>
-            <div className="container max-w-screen-xl pt-0 mx-auto overflow-hidden md:pt-20">
+            <div className="container max-w-screen-xl pt-0 mx-auto md:pt-20">
                 <div className="flex flex-col items-center justify-center px-4 py-10 pb-0 md:flex-row lg:flex-row md:px-0 md:py-0">
                     <div className="basis-1/2 abt-txt m1-h p1 aos-init aos-animate" data-aos="fade-right" data-aos-duration="1000">
                         <h4 className="text-3xl font-bold font-poppins md:text-3xl">

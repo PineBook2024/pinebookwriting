@@ -93,13 +93,13 @@ export default function PopupBundle({ isOpen, onClose, service }) {
             {isOpen && (
                 <section className="fixed inset-0 z-50 flex flex-col items-center justify-center w-auto bg-black bg-opacity-50 btm-form dark-form-bg md:flex-row">
                     <div className="relative my-20 max-w-7xl home-popup-modal-wrapper">
-                        <Image
+                        {/* <Image
                             className="text-center form-off-badge"
                             src={"/images/form-badge.png"}
                             width={100}
                             height={100}
                             loading="lazy"
-                        ></Image>
+                        ></Image> */}
                         <div className="relative mb-12 bg-gray-200 form-mid-wrap connect-form-border transparent-connect-form-border">
                             <div className="relative flex flex-col items-center justify-start gap-10 px-3 mx-0 md:flex-row md:mx-10">
                                 <button type="button" onClick={onClose} className="px-4 py-2 ml-4 text-black bg-gray-300 rounded home-close-btn-modal hover:bg-gray-400">
@@ -117,8 +117,8 @@ export default function PopupBundle({ isOpen, onClose, service }) {
 
                                 <form className="popup-form-wrapper" onSubmit={handleSubmit}>
                                     <div className="text-center">
-                                        <h2 className="mt-2 text-2xl text-white font-poppins"> Celebrate with Us!</h2>
-                                        <p className="text-2xl text-white font-poppins">Exclusive Offer: Expert Book Writing at <span className="text-blink">50% Off</span> – Your Story Deserves to be Heard!</p>
+                                        <h2 className="mt-2 mb-2 text-2xl text-white font-poppins"> Let’s Talk About Your Project!</h2>
+                                        <p className="text-1xl text-white font-poppins">Have a book idea? finished your manuscript? or have questions about publishing? Tell us a little about your project and what you need help with. Our team will get in touch and guide you through the next steps.</p>
                                     </div>
 
                                     <div className="py-5">
